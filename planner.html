@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>취업 준비 플래너 · 후디잡</title>
+<meta name="description" content="무료 직업 테스트로 찾은 추천 직업 3개의 하는 일, 자격증이 필요한지, 준비 순서, 일자리 찾는 법을 한 권의 맞춤 안내서(PDF)로 보내 드려요.">
+<style>
+@font-face{font-family:'Pretendard';src:url(pretendard-subset.woff2) format('woff2');font-weight:45 920;font-display:swap}
+:root{color-scheme:light;--ink:#302B25;--sub:#70665C;--line:#E7E1D7;--gold:#D9A21B;--butter:#F5CA55;--cream:#FFF7D9;--bg:#F5EFE3;--paper:#FFFDF8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 'Pretendard','Noto Sans KR',sans-serif;word-break:keep-all;overflow-x:clip}
+a{color:var(--ink)}
+button{font:inherit;color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+[hidden]{display:none!important}
+.wrap{max-width:600px;margin:0 auto;background:var(--paper);min-height:100vh;display:flex;flex-direction:column}
+header{position:sticky;top:0;z-index:5;height:64px;padding:0 20px;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid rgba(231,225,215,.45)}
+.logo{font-size:24px;font-weight:900;letter-spacing:-1px;text-decoration:none;margin-right:auto}
+.logo span{color:var(--gold)}
+.top{display:flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--butter);box-shadow:0 6px 18px rgba(217,162,27,.28);font-size:15px;font-weight:700;text-decoration:none}
+main{flex:1;padding:28px 20px 40px}
+.eyebrow{margin:0;font-size:16px;font-weight:700;color:#9A6F0B}
+h1{margin:6px 0 12px;font-size:30px;line-height:1.3;font-weight:900;letter-spacing:-1px}
+.lead{margin:0 0 18px;color:var(--sub)}
+.sect{margin:36px 0 8px;font-size:22px;font-weight:900}
+.sub{margin:0 0 14px;color:var(--sub);font-size:16px}
+.price{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;padding:16px 18px;border-radius:14px;background:var(--cream);margin:0 0 16px}
+.free{display:inline-block;padding:3px 12px;border-radius:99px;background:#302B25;color:var(--butter);font-size:15px;font-weight:700}
+.price b{font-size:22px}
+.price s{color:var(--sub);font-size:17px}
+.price small{flex-basis:100%;font-size:15px;color:var(--sub)}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:60px;padding:12px 20px;border:0;border-radius:12px;background:var(--butter);box-shadow:0 6px 18px rgba(217,162,27,.28);font-size:20px;font-weight:900;text-decoration:none;text-align:center;cursor:pointer}
+.btn.ghost{background:#fff;box-shadow:none;border:1px solid var(--gold);font-weight:700;font-size:18px;margin-top:10px}
+.mycode{padding:18px 20px;border-radius:14px;border:1px dashed var(--gold);margin:0 0 16px;text-align:center}
+.mycode span{display:block;font-size:15px;color:var(--sub)}
+.mycode strong{display:block;font-size:26px;letter-spacing:2px;margin:2px 0}
+.shots{display:flex;gap:12px;overflow-x:auto;margin:0 -20px;padding:4px 20px 12px;scroll-snap-type:x mandatory;scroll-padding-left:20px;scrollbar-width:none}
+.shots figure{flex:0 0 72%;margin:0;scroll-snap-align:start}
+.shots img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);box-shadow:0 6px 18px rgba(48,43,37,.08);background:#fff}
+.shots figcaption{margin-top:8px;font-size:16px;font-weight:700}
+.shots figcaption span{display:block;font-weight:400;font-size:15px;color:var(--sub)}
+.swipe{margin:0;font-size:14px;color:var(--sub)}
+.toc{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:14px;background:#fff}
+.toc li{display:flex;gap:14px;padding:14px 18px;border-top:1px solid var(--line)}
+.toc li:first-child{border-top:0}
+.toc b{flex:0 0 64px;color:#9A6F0B;font-size:16px}
+.toc span{font-size:17px}
+.toc small{display:block;font-size:15px;color:var(--sub)}
+.pl{display:grid;gap:10px}
+.pl div{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.pl svg{flex:0 0 56px}
+.pl b{display:block;font-size:18px}
+.pl span{font-size:15px;color:var(--sub)}
+.note{margin:10px 0 0;font-size:14px;color:var(--sub)}
+.steps{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:10px}
+.steps li{display:flex;gap:14px;align-items:flex-start;padding:16px;border-radius:12px;background:var(--cream)}
+.steps i{flex:0 0 auto;width:36px;height:36px;border-radius:50%;background:var(--butter);display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:900}
+.steps b{display:block;font-size:18px}
+.steps span{font-size:16px;color:#4A433B}
+.beta{padding:18px 20px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.beta b{display:block;font-size:18px;margin-bottom:4px}
+.beta p{margin:0;font-size:16px;color:#4A433B}
+details{border:1px solid var(--line);border-radius:12px;background:#fff;margin:0 0 10px}
+summary{min-height:56px;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:18px;font-weight:700;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';font-size:24px;color:var(--gold);flex:0 0 auto}
+details[open] summary::after{content:'−'}
+details p{margin:0;padding:0 18px 16px;font-size:16px;color:#4A433B}
+.notice{margin:28px 0 0;padding:18px 20px;border-radius:12px;background:#F3EDE2;font-size:15px;color:var(--sub)}
+.notice ul{margin:0;padding-left:18px}
+footer{padding:24px 20px 40px;font-size:14px;color:var(--sub);border-top:1px solid var(--line)}
+footer a{color:var(--sub);margin-right:14px}
+.mailline{margin:12px 0 0;color:var(--ink);font-weight:700}
+.mailline a{color:inherit;margin:0}
+</style></head>
+<body><div class="wrap">
+<header><a class="logo" href="index.html">후디잡<span>.</span></a><a class="top" href="test.html">무료 테스트</a></header>
+<main>
+<p class="eyebrow">취업 준비 플래너</p>
+<h1>추천 직업 3개,<br>준비 방법까지 한 권에</h1>
+<p class="lead"><b>무료 직업 테스트</b>는 어떤 일이 나와 맞는지 알려 드리고, <b>취업 준비 플래너</b>는 그 일을 어떻게 준비할지 알려 드려요. 테스트에서 나온 내 추천 직업 3개를 하나씩 풀어 드려요. 어떤 일인지, 자격증이 꼭 필요한지, 무엇부터 준비할지, 일자리는 어디서 찾는지까지 담은 맞춤 안내서(PDF)예요.</p>
+
+<div class="price"><span class="free" data-free-badge>1월 31일까지 무료</span><b>오픈 기념 무료</b><s>8,800원</s><small>무료 기간이 끝나면 네이버 스마트스토어에서 8,800원에 판매해요.</small></div>
+
+<div class="mycode" id="mycode" hidden><span>나의 결과 코드</span><strong id="code"></strong><span>신청서에 이 코드를 적어 주세요</span></div>
+<a class="btn" id="apply" href="#">무료로 신청하기</a>
+<a class="btn ghost" id="totest" href="test.html">아직 테스트 전이라면 · 무료 테스트 먼저 하기</a>
+
+<p class="sect">이런 안내서를 받아요</p>
+<p class="sub">실제 안내서 화면이에요. (예시: 김하나 님, 자격증 준비형)</p>
+<div class="shots">
+ <figure><img src="guide-cover.jpg" alt="안내서 표지 예시. 이름, 결과 유형, 추천 직업 3개, 함께하는 플래너가 적혀 있다" loading="lazy" width="440" height="621"><figcaption>표지와 결과 요약<span>내 유형과 추천 직업 3개를 한눈에</span></figcaption></figure>
+ <figure><img src="guide-job.jpg" alt="이 직업은요 쪽 예시. 하는 일, 평균 연봉, 전망, 만족도, 추천 이유가 적혀 있다" loading="lazy" width="440" height="621"><figcaption>이 직업은요<span>하는 일, 연봉, 전망, 나에게 추천한 이유</span></figcaption></figure>
+ <figure><img src="guide-prep.jpg" alt="이렇게 준비해요 쪽 예시. 자격증이 필요한지와 준비 순서 4단계가 적혀 있다" loading="lazy" width="440" height="621"><figcaption>이렇게 준비해요<span>자격증이 꼭 필요한지, 준비 순서 4단계</span></figcaption></figure>
+ <figure><img src="guide-find.jpg" alt="일자리 찾기 쪽 예시. 공고를 바로 여는 QR코드와 검색어가 적혀 있다" loading="lazy" width="440" height="621"><figcaption>일자리 찾기<span>공고를 바로 여는 QR코드와 검색어</span></figcaption></figure>
+</div>
+<p class="swipe">옆으로 밀어서 더 보기 →</p>
+
+<p class="sect">안내서 구성 (11쪽)</p>
+<ol class="toc">
+ <li><b>1~2쪽</b><span>표지와 결과 요약<small>내 유형, 추천 직업 3개, 함께하는 플래너</small></span></li>
+ <li><b>직업마다<br>3쪽씩</b><span>이 직업은요 · 이렇게 준비해요 · 일자리 찾기<small>하는 일과 연봉·전망(고용24 기준), 자격증이 필요한지와 시험 방식, 준비 순서, 공고 찾는 QR과 검색어</small></span></li>
+</ol>
+
+<p class="sect">함께하는 플래너</p>
+<div class="pl">
+ <div><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#F5CA55"/><path d="M12 52c2-10 9-15 16-15s14 5 16 15" fill="#FFFFFF" stroke="#302B25" stroke-width="2"/><circle cx="28" cy="24" r="10" fill="#F2D3B3" stroke="#302B25" stroke-width="2"/><path d="M18 22c0-7 5-10 10-10s10 3 10 10c-3-3-7-4-10-4s-7 1-10 4z" fill="#6B4E37"/></svg><p style="margin:0"><b>지호 플래너 · 경력 기반 플래닝</b><span>쌓아 온 경력을 살릴 수 있는 일과 준비 순서를 짚어 드려요.</span></p></div>
+ <div><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#F9E9AA"/><path d="M12 52c2-10 9-15 16-15s14 5 16 15" fill="#FFFFFF" stroke="#302B25" stroke-width="2"/><circle cx="28" cy="24" r="10" fill="#F2D3B3" stroke="#302B25" stroke-width="2"/><path d="M17 26c-1-9 5-14 11-14s12 5 11 14c-1-5-3-7-5-8-3 2-9 2-12 0-2 1-4 3-5 8z" fill="#6B4E37"/></svg><p style="margin:0"><b>도영 플래너 · 새 직업 찾기</b><span>적성에 맞는 새로운 직업을 찾고, 첫걸음 떼는 방법을 알려 드려요.</span></p></div>
+ <div><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#EAD9C4"/><path d="M12 52c2-10 9-15 16-15s14 5 16 15" fill="#FFFFFF" stroke="#302B25" stroke-width="2"/><circle cx="28" cy="24" r="10" fill="#F2D3B3" stroke="#302B25" stroke-width="2"/><path d="M18 21c1-6 5-9 10-9s9 3 10 9c-6-2-14-2-20 0z" fill="#6B4E37"/></svg><p style="margin:0"><b>지연 플래너 · 자격증 준비</b><span>필요한 자격증 찾기부터 시험 준비까지 꼼꼼하게 챙겨 드려요.</span></p></div>
+</div>
+<p class="note">※ 테스트 결과 유형에 맞는 플래너가 안내서를 함께해요. 플래너는 안내를 돕는 후디잡의 가상 인물이에요. 실제 상담사가 아니에요.</p>
+
+<p class="sect">신청 방법</p>
+<ol class="steps">
+ <li><i>1</i><div><b>무료 직업 테스트 하기</b><span>결과 화면 아래에 나오는 결과 코드(예: C-43-41-44)를 확인해요.</span></div></li>
+ <li><i>2</i><div><b>신청서 보내기</b><span>이름, 안내서를 받을 이메일, 결과 코드를 적어 보내요.</span></div></li>
+ <li><i>3</i><div><b>이메일로 받기</b><span>영업일 기준 2일 안에 맞춤 안내서(PDF)를 보내 드려요.</span></div></li>
+</ol>
+<a class="btn" href="#" data-apply>무료로 신청하기</a>
+
+<p class="sect">무료 기간에 부탁드려요</p>
+<div class="beta"><b>틀린 정보를 알려 주세요</b><p>안내서는 고용24와 큐넷 자료로 만들었지만, 바뀐 정보나 실제와 다른 내용이 있을 수 있어요. 안내서를 받은 메일에 답장으로 알려 주시면 확인해서 고치고, 고친 안내서를 다시 보내 드려요.</p></div>
+
+<p class="sect">자주 묻는 질문</p>
+<details><summary>테스트를 안 하고 신청할 수 있나요?</summary><p>안내서는 테스트 결과에 맞춰 만들어서 결과 코드가 꼭 필요해요. 테스트는 가입 없이 6분이면 끝나요.</p></details>
+<details><summary>언제 받을 수 있나요?</summary><p>신청을 확인한 날부터 영업일 기준 2일 안에 이메일로 보내 드려요. 메일이 안 보이면 스팸함도 확인해 주세요.</p></details>
+<details><summary>안내서에 응시료나 시험 일정은 없나요?</summary><p>응시료, 합격률, 시험 일정은 해마다 바뀌어서 안내서에 적지 않았어요. 자격증마다 큐넷 최신 정보로 바로 연결되는 QR코드를 넣어 드려요.</p></details>
+<details><summary>무료 기간이 끝나면 어떻게 되나요?</summary><p>네이버 스마트스토어에서 8,800원에 판매해요. 무료 기간에 신청하신 분은 추가 비용이 없어요.</p></details>
+<details><summary>개인정보는 어떻게 쓰이나요?</summary><p>이름, 이메일, 결과 코드만 받고 안내서를 보내는 데만 써요. 보낸 뒤 1년이 지나면 지워요. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>에 있어요.</p></details>
+
+<div class="notice"><ul>
+<li>안내서는 새 일을 찾는 데 참고하실 수 있도록 드리는 정보이며, 취업이나 자격 취득을 보장하지 않아요.</li>
+<li>후디잡은 직업상담이나 취업 알선을 하지 않아요.</li>
+<li>직업 정보는 고용노동부·한국고용정보원 직업정보(고용24, 워크피디아), 자격증 정보는 큐넷(한국산업인력공단)을 바탕으로 했어요.</li>
+</ul></div>
+</main>
+<footer><a href="about.html">브랜드 소개</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><p class="mailline">제휴 문의 · <a href="mailto:hoodyjob@gmail.com">hoodyjob@gmail.com</a></p><p>© 2026 후디잡</p></footer>
+</div>
+<script>
+// 신청서 주소는 pages/forms.json 에서 넣어요
+const FORM_URL='https://docs.google.com/forms/d/e/1FAIpQLSdKJNPp0eb0UQwY_4vwMgaOEdKGF4opgIBXFXHCJg8W4e4f1A/viewform', CODE_ENTRY='entry.379208571';
+const m=/#code=([ABC]-\d\d-\d\d-\d\d)/.exec(location.hash);
+const code=m?m[1]:'';
+if(code){document.getElementById('mycode').hidden=false;document.getElementById('code').textContent=code;document.getElementById('totest').hidden=true}
+const go=FORM_URL?FORM_URL+(code&&CODE_ENTRY?(FORM_URL.includes('?')?'&':'?')+'usp=pp_url&'+CODE_ENTRY+'='+encodeURIComponent(code):''):'#soon';
+if(!FORM_URL)document.querySelectorAll('#apply,[data-apply]').forEach(a=>{a.textContent='신청서 준비 중이에요';a.setAttribute('aria-disabled','true');a.style.opacity=.5;a.onclick=e=>e.preventDefault()});
+if(FORM_URL)document.querySelectorAll('#apply,[data-apply]').forEach(a=>{a.href=go;a.target='_blank';a.rel='noopener'});
+</script>
+<script>window.freeBadge=function(){var FREE_END="2027-01-31";if(!FREE_END)return;var d=Math.ceil((new Date(FREE_END+"T23:59:59+09:00")-new Date())/86400000);document.querySelectorAll("[data-free-badge]").forEach(function(e){e.textContent=d>0?"1월 31일까지 무료":(d===0?"오늘까지 무료":"8,800원")})};window.freeBadge();</script>
+</body></html>
